@@ -1,0 +1,6 @@
+# Python 3.10, 3.11 or 3.12
+# MediaPipe stays on 0.10.35: the guide this came from reports that the 1.x releases crash on Apple Silicon Macs.
+# MediaPipe already installs opencv-contrib-python, so opencv-python is left out on purpose
+# (having both installs two copies of the same cv2 module, which can break the video window).
+mediapipe==0.10.35
+numpy
