@@ -2,7 +2,9 @@
 
 See a makeup look on your own face, live, before you commit to it. This webcam app finds your eyes and lips in real time and draws eyeliner, a wing, a lash tint and lipstick in the shade you pick.
 
-<!-- Add a short screen recording of the app running here, for example: ![The try-on running live](demo.gif) -->
+![The try-on adding liner, a wing, lash tint and lipstick, cycling through the five shades, then a before and after split](demo.gif)
+
+*The face in this demo was made with artificial intelligence in Canva and is not a real person. The makeup was drawn on it by this app's photo mode.*
 
 Built from the "Burgundy Liner Try-On" beginner computer vision build guide by Hinna, with bug fixes and a lipstick mode added.
 
